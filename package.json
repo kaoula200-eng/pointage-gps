@@ -1,0 +1,26 @@
+{
+  "name": "pointage-gps",
+  "version": "1.0.0",
+  "description": "Application Windows de pointage GPS",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^37.10.3",
+    "electron-builder": "^26.8.1"
+  },
+  "build": {
+    "appId": "com.pointage.gps",
+    "productName": "PointageGPS",
+    "files": [
+      "main.js",
+      "package.json"
+    ],
+    "win": {
+      "target": "portable",
+      "icon": "public/favicon.ico"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+.env
+/vendor
+/node_modules
+dist
+pointage-gps-win32-x64
+*.exe

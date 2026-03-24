@@ -1,0 +1,9 @@
+GeoTrack - Systeme de Suivi de Pointage GPS 
+ 
+Copyright (c) 2025 GeoTrack 
+ 
+Tous droits reserves. 
+ 
+Ce logiciel est la propriete de GeoTrack. 
+Toute reproduction, distribution, modification ou revente est interdite sans autorisation ececho Toute reproduction, distribution, modification ou revente est interdite sans autorisation ecrite prealable. 
+Toute reproduction, distribution, modification ou revente est interdite sans autorisation ecrite prealable. 
